@@ -1,7 +1,101 @@
 *{
     font-family: Arial, Helvetica, sans-serif;
     color: aliceblue;
+    margin: 6px 8px;
 }
 body{
     background-color: black;
+    margin: 0 auto;
+    /* height: 100vh; */
+    
+}
+/* header{
+    margin: 0;
+} */
+.hero{
+    height: 500px;
+}
+nav{
+    float: right;
+    margin: 0px 8px 0;
+}
+ul{
+    margin: 0;
+}
+nav li{
+    margin-top: 3px;
+    list-style-type: none;
+    float: left;
+    margin-left:6px;
+    margin-bottom: 0;
+    background-color: red;
+    padding: 4px 12px;
+    border-radius: 6px;
+}
+nav li:hover{
+    cursor: pointer;
+    color: goldenrod;
+    background-color: antiquewhite;
+    /* padding: 5px 0px; */
+    color: black;
+
+}
+/* .clear{
+    clear: both;
+} */
+.dynamite{
+    height: 100%;
+    width: 100%;
+    background-image: url('images/dynamite.jpg');
+    background-size: cover;
+    /* z-index: -1; */
+    margin: 0;
+
+} 
+.gwon{
+    position: absolute;
+    top: 45%;
+    left: 75%;
+    margin: 0;
+    padding: 0;
+}
+.gwon p{
+    color: rgb(102, 218, 154);
+    font-weight: 700;
+}
+
+button{
+    position: relative;
+    left: 65%;
+    margin-top:16px;
+    background-color: goldenrod;
+    border: none;
+    outline: none;
+    width: 144px;
+    height: 30px;
+    border-radius: 8px;
+    color: black;
+    padding: 0;
+}
+button:hover{
+    background-color: black;
+    color: greenyellow;
+    cursor: pointer;
+}
+.stories{
+    padding: 0;
+    margin: 0px;
+
+}
+.news{
+    /* display: inline-block; */
+    margin-top: 0px;
+    float: left;
+    width: 32%;
+    vertical-align: top;
+}
+img{
+    margin: 4px 0px;
+    height: 220px;
+    width: 99%;
 }
