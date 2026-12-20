@@ -9,9 +9,7 @@ body{
     /* height: 100vh; */
     
 }
-/* header{
-    margin: 0;
-} */
+
 .hero{
     height: 500px;
 }
@@ -40,9 +38,7 @@ nav li:hover{
     color: black;
 
 }
-/* .clear{
-    clear: both;
-} */
+
 .dynamite{
     height: 100%;
     width: 100%;
